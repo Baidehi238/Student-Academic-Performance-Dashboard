@@ -25,9 +25,13 @@ This project focuses on analysing first-semester student results through interac
 - Subject-wise grade distribution matrix.
 - Interactive subject and assessment-type slicers.
 
-### Dashboard Previews
+## Dashboard Previews
+
+### 1. Student Academic Performance Overview
 
 ![Student Academic Performance Overview](Screenshots/Page-01.jpg)
+
+### 2. Academic Performance Analysis
 
 ![Academic Performance Analysis](Screenshots/Page-02.jpg)
 
@@ -52,6 +56,11 @@ Student-Academic-Performance-Dashboard/
 │   ├── Page-02.jpg
 │   └── README.md
 │
+├── Documentation/
+│   ├── DAX_Measures.md
+│   ├── Data_Dictionary.md
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -69,6 +78,10 @@ The dashboard uses student academic result data provided by the college faculty 
 
 ## Author
 
+## Author
+
 **Baidehi Urmaliya**
-Computer Science (AI & ML) Student
-GitHub Profile - https://github.com/Baidehi238
+
+Computer Science Engineering | Artificial Intelligence & Machine Learning
+
+[GitHub Profile](https://github.com/Baidehi238)
