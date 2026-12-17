@@ -29,7 +29,7 @@ This project focuses on analysing first-semester student results through interac
 
 ### 1. Student Academic Performance Overview
 
-![Student Academic Performance Overview](Screenshots/Page-01.jpg)
+![Student-Academic-Performance-Overview](Screenshots/Page-01.jpg)
 
 ### 2. Academic Performance Analysis
 
@@ -76,7 +76,10 @@ The dashboard uses student academic result data provided by the college faculty 
 - Analysing academic performance through visualisations.
 - Building slicers and interactive report elements.
 
-## Author
+## Documentation
+
+- [DAX Measures](Documentation/DAX_Measures.md)
+- [Data Dictionary](Documentation/Data_Dictionary.md)
 
 ## Author
 
