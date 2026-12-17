@@ -25,6 +25,12 @@ This project focuses on analysing first-semester student results through interac
 - Subject-wise grade distribution matrix.
 - Interactive subject and assessment-type slicers.
 
+### Dashboard Previews
+
+![Student Academic Performance Overview](Screenshots/Page-01.jpg)
+
+![Academic Performance Analysis](Screenshots/Page-02.jpg)
+
 ## Tools and Technologies
 
 - Microsoft Power BI
